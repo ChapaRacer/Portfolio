@@ -73,9 +73,9 @@ export default function Portfolio() {
           <div>
             <h2 className="font-['Fraunces',serif] text-[clamp(1.6rem,3vw,2.1rem)] text-[#24261F] font-medium m-0 mb-8">About</h2>
             <p className="max-w-[62ch] text-[#5B5C50] m-0 mb-6">
-              I'm a Computer Systems Engineer graduating from Instituto Tecnológico de Morelia
+              I'm a Computer Systems Engineer from Instituto Tecnológico de Morelia
               with a specialization in Software Development. Most of my hands-on experience
-              comes from three complete projects taken from first line of code to production:
+              comes from building production software from the first line of code to deployment:
               a financial dashboard used by a real finance team, a cybersecurity training
               platform built with a university research group, and a full-stack microservices-based
               backend system for warehouse inventory management.
@@ -121,6 +121,7 @@ export default function Portfolio() {
                 <li className="text-[0.95rem] text-[#5B5C50] pb-2 border-b border-[#C9C4B5]">TypeScript</li>
                 <li className="text-[0.95rem] text-[#5B5C50] pb-2 border-b border-[#C9C4B5]">Python</li>
                 <li className="text-[0.95rem] text-[#5B5C50] pb-2 border-b border-[#C9C4B5]">Java</li>
+                <li className="text-[0.95rem] text-[#5B5C50] pb-2 border-b border-[#C9C4B5]">HTML</li>
                 <li className="text-[0.95rem] text-[#5B5C50] pb-2 border-b border-[#C9C4B5]">SQL</li>
               </ul>
             </div>
@@ -194,6 +195,25 @@ export default function Portfolio() {
               </div>
             </li>
 
+            <li className="grid gap-[0.4rem] md:gap-8 md:grid-cols-[200px_1fr] py-[2.2rem] border-b border-[#C9C4B5]">
+              <div className="text-[0.88rem] text-[#5B5C50] whitespace-nowrap">Oct 2026 - Nov 2026</div>
+              <div>
+                <h3 className="font-['Fraunces',serif] text-[1.15rem] font-medium m-0 mb-[0.6rem]">
+                  Full Stack Developer, Freelance <span className="font-sans text-[0.95rem] text-[#5B5C50] font-normal">· Local Greengrocery</span>
+                </h3>
+                <p className="max-w-[62ch] text-[#5B5C50] m-0">
+                  Built and deployed a custom web-based point-of-sale and inventory management
+                  system for daily retail operations.
+                  Engineered real-time product search, pagination, and multi-unit ticket
+                  controls alongside direct hardware integration for a USB weight scale,
+                  thermal receipt printer and cash drawer
+                </p>
+                <a className="inline-block mt-[0.7rem] text-[0.9rem] text-[#2C4238] no-underline border-b border-[#3F5D50] hover:text-[#3F5D50]" href="https://github.com/ChapaRacer/pos" target="_blank" rel="noopener noreferrer">
+                  View repository
+                </a>
+              </div>
+            </li>
+
           </ol>
         </section>
 
@@ -227,6 +247,20 @@ export default function Portfolio() {
               </div>
               <p className="max-w-[62ch] text-[#5B5C50] m-0">
                 A JavaScript application built to sharpen fundamentals in state management and interactive UI logic outside of a framework's guardrails.
+              </p>
+            </li>
+
+            <li className="py-[2rem] border-b border-[#C9C4B5]">
+              <div className="flex flex-wrap items-baseline justify-between gap-[0.6rem] mb-[0.6rem]">
+                <h3 className="font-['Fraunces',serif] text-[1.2rem] font-medium m-0">
+                  <a className="no-underline text-[#24261F] bg-[linear-gradient(#3F5D50,#3F5D50)] bg-no-repeat [background-position:0_100%] [background-size:0%_1px] transition-[background-size] duration-200 ease-in pb-[2px] hover:[background-size:100%_1px] hover:text-[#2C4238]" href="https://github.com/ChapaRacer/pos" target="_blank" rel="noopener noreferrer">
+                    Point-of-Sale (POS)
+                  </a>
+                </h3>
+                <span className="text-[0.85rem] text-[#5B5C50]">HTML · Python</span>
+              </div>
+              <p className="max-w-[62ch] text-[#5B5C50] m-0">
+                A HTML/Python application built for a greengrocery as an inventory management, money management and point-of-sale tool.
               </p>
             </li>
 
